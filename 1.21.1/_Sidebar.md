@@ -36,6 +36,7 @@
 - [Block sound types](1.21.1-block-sounds)
 - [Map colors](1.21.1-map-colors)
 - [Damage types](1.21.1-damage-types)
+- [Entities](1.21.1-entities)
 
 ---
 
@@ -73,3 +74,4 @@
 - [Tipos de sonido de bloque](1.21.1-es-block-sounds)
 - [Colores de mapa](1.21.1-es-map-colors)
 - [Tipos de daño](1.21.1-es-damage-types)
+- [Entidades](1.21.1-es-entities)

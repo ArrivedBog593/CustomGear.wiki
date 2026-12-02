@@ -24,6 +24,7 @@
 - [Tags](1.21.1-tags)
 - [Mob Drops](1.21.1-mob-drops)
 - [Damage Resistances](1.21.1-damage-resistances)
+- [How Values Are Calculated](1.21.1-calculations)
 
 *Servers*
 - [Content Packs](1.21.1-content-packs)
@@ -60,6 +61,7 @@
 - [Tags](1.21.1-es-tags)
 - [Drops de mobs](1.21.1-es-mob-drops)
 - [Resistencias de daño](1.21.1-es-damage-resistances)
+- [Cómo se calculan los valores](1.21.1-es-calculations)
 
 *Servidores*
 - [Packs de contenido](1.21.1-es-content-packs)

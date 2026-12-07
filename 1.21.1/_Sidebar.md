@@ -13,11 +13,13 @@
 - [Weapons](1.21.1-weapons)
 - [Tools](1.21.1-tools)
 - [Food](1.21.1-food)
+- [Items & Accessories](1.21.1-items)
 - [Blocks](1.21.1-blocks)
 - [Fluids](1.21.1-fluids)
 - [Containers](1.21.1-containers)
 
 *Systems*
+- [Accessory Slots](1.21.1-accessory-slots)
 - [Textures & Models](1.21.1-textures-and-models)
 - [Recipes](1.21.1-recipes)
 - [Recipe Examples](1.21.1-recipe-examples)
@@ -51,11 +53,13 @@
 - [Armas](1.21.1-es-weapons)
 - [Herramientas](1.21.1-es-tools)
 - [Comida](1.21.1-es-food)
+- [Ítems y accesorios](1.21.1-es-items)
 - [Bloques](1.21.1-es-blocks)
 - [Fluidos](1.21.1-es-fluids)
 - [Contenedores](1.21.1-es-containers)
 
 *Sistemas*
+- [Espacios de accesorio](1.21.1-es-accessory-slots)
 - [Texturas y modelos](1.21.1-es-textures-and-models)
 - [Recetas](1.21.1-es-recipes)
 - [Ejemplos de recetas](1.21.1-es-recipe-examples)

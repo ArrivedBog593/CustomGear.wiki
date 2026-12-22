@@ -7,6 +7,7 @@ Pick the version you play on:
 
 | Minecraft | Mod version | Documentation |
 |-----------|-------------|---------------|
+| 1.21.11 | 1.2.0 | [English](1.21.11-Home) · [Español](1.21.11-es-Home) |
 | 1.21.1 | 1.2.0 | [English](1.21.1-Home) · [Español](1.21.1-es-Home) |
 
 Each jar is built for one Minecraft version and one loader, and says which in

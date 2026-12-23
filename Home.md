@@ -8,7 +8,7 @@ Pick the version you play on:
 | Minecraft | Mod version | Documentation |
 |-----------|-------------|---------------|
 | 1.21.11 | 1.3.0 | [English](1.21.11-Home) · [Español](1.21.11-es-Home) |
-| 1.21.1 | 1.2.0 | [English](1.21.1-Home) · [Español](1.21.1-es-Home) |
+| 1.21.1 | 1.3.0 | [English](1.21.1-Home) · [Español](1.21.1-es-Home) |
 
 Each jar is built for one Minecraft version and one loader, and says which in
 its name: `customgear-fabric-1.0.0+mc1.21.1.jar` is Custom Gear 1.0.0 for

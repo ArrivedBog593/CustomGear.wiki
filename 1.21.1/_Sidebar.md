@@ -7,6 +7,7 @@
 - [Home](1.21.1-Home)
 - [Getting Started](1.21.1-getting-started)
 - [Common Fields](1.21.1-common-fields)
+- [JSON editor](https://arrivedbog593.github.io/CustomGear/)
 
 *Content*
 - [Armor Sets](1.21.1-armor-sets)
@@ -47,6 +48,7 @@
 - [Inicio](1.21.1-es-Home)
 - [Primeros pasos](1.21.1-es-getting-started)
 - [Campos comunes](1.21.1-es-common-fields)
+- [Editor de JSON](https://arrivedbog593.github.io/CustomGear/)
 
 *Contenido*
 - [Sets de armadura](1.21.1-es-armor-sets)
